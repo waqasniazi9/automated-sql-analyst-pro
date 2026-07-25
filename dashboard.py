@@ -221,7 +221,7 @@ with col_go:
     run = st.button("Ask", type="primary", use_container_width=True)
 
 if run and question.strip():
-<< << << < HEAD
+     HEAD
    # Enforce demo query limit
    if DEMO_MODE and st.session_state["query_count"] >= DEMO_QUERY_LIMIT:
         st.error(
@@ -238,11 +238,11 @@ if run and question.strip():
             # Only count successful, non-cached queries against the limit
             if result.ok and not result.from_cache:
                 st.session_state["query_count"] += 1
-== =====
+
    with st.spinner("Generating SQL → validating → executing → summarizing…"):
         result = analyst.ask(question.strip())
         st.session_state["thread"].append(result)
->>>>>> > 6c1ad2c459ec1a91f9408234e55cd859e593ae1e
+        6c1ad2c459ec1a91f9408234e55cd859e593ae1e
 
 
 # --------------------------------------------------------------------------- #
